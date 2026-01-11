@@ -206,7 +206,3 @@ These skills fulfill the A1 Checkpoint requirement of building **3-5 Claude Code
 4. Customize skills for your own workflow
 
 ---
-
-## Author
-
-Built as part of Agent Factory A1 Checkpoint assignment for Panaversity's Agentic AI course.
