@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:agentfactory.panaversity.org)",
+      "WebSearch"
+    ]
+  }
+}

@@ -2,6 +2,17 @@
 
 This repository contains custom Claude Code skills built for the Agent Factory A1 Checkpoint. These skills optimize my daily Agentic AI learning workflow as a Pakistani student.
 
+## 🎬 Demo Video
+
+<div align="center">
+  <a href="https://youtu.be/vlVjm-Qq2VQ">
+    <img src="https://img.youtube.com/vi/vlVjm-Qq2VQ/maxresdefault.jpg" alt="Claude Code Skills Demo" width="600"/>
+  </a>
+  <p><em>Click to watch the demo on YouTube</em></p>
+</div>
+
+---
+
 ## Skills Overview
 
 | Skill | Purpose | Daily Use |
